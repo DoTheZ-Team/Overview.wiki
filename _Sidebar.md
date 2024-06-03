@@ -14,8 +14,6 @@
 * [[How to use 'glue']]
 * [[Trouble shooting]]
 
-## 🔨 Developers
-
 ### Frontend
 
 * [FrontEnd Service](https://github.com/DoTheZ-Team/glue-fe)
