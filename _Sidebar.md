@@ -18,7 +18,7 @@
 
 ### Frontend
 
-* [Repository](https://github.com/DoTheZ-Team/glue-fe)
+* [FrontEnd Service](https://github.com/DoTheZ-Team/glue-fe)
 
 ### Backend
 
