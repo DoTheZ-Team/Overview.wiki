@@ -1,6 +1,6 @@
 ## 🏠 Home
 
-* [Welcome to singtome](Home)
+* [Welcome to DoTHEZ](Home)
 
 ## 🏛️ Community
 
@@ -11,33 +11,27 @@
 
 ## 👋🏻 For beginners
 
-* [[How to use 'singtome']]
+* [[How to use 'glue']]
 * [[Trouble shooting]]
-
-## ✨ Features
-
-* [[Voice Conversion]]
-* [[Vocal Remover]]
-* [[Music Player]]
-* [[Registration]]
-* [[Administrator page]]
 
 ## 🔨 Developers
 
 ### Frontend
 
-* [Repository](https://github.com/Singing-voice-conversion/Front)
+* [Repository](https://github.com/DoTheZ-Team/glue-fe)
 
 ### Backend
 
-* [Repository](https://github.com/Singing-voice-conversion/Backend)
-* [[Cloud Architecture]]
+* [Post Service](https://github.com/DoTheZ-Team/post-service)
+* [Blog Service](https://github.com/DoTheZ-Team/blog-service)
+* [Auth Service](https://github.com/DoTheZ-Team/auth-service)
+* [Sticker Service](https://github.com/DoTheZ-Team/sticker-service)
+* [Recommendation Service](https://github.com/DoTheZ-Team/recommendation-service)
 
-### AI
+### Architecture
 
-* [Repository](https://github.com/Singing-voice-conversion/singtome-model)
-* [[Ultimate Vocal Remover]]
-* [[Retrieval Voice Conversion]]
+* [Repository]()
+
 
 
 
