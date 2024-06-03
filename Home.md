@@ -1,7 +1,7 @@
 <img width="1048" alt="Screenshot 2024-06-03 at 6 54 10 PM" src="https://github.com/DoTheZ-Team/Overview/assets/24919880/2b80f79c-5366-458b-acfa-7bfe09d3cae2">
 
 
-## Introduction
+## 🖥️ Introduction
 
 KEA 4기 Team DoTheZ(두더지) Glue 페이지에 온 것을 환영합니다! 👋🏻   
 해당 위키페이지는 가천대학교 **카카오엔터프라이즈** 아카데미에서 약 4달(2024.03 ~ 2024.06)동안 협업한 프로젝트에 대해 기술되어 있습니다.
@@ -35,7 +35,7 @@ KEA 4기 Team DoTheZ(두더지) Glue 페이지에 온 것을 환영합니다! �
 
 <br>
 
-## Contributors
+## 🧑🏻‍💻👩🏻‍💻 Contributors
 
 <h3> Frontend part Team members </h3>
 
