@@ -41,22 +41,22 @@ KEA 4기 Team DoTheZ(두더지) Glue 페이지에 온 것을 환영합니다! �
 
 | Profile | Name | Role |
 | :---: | :---: | :---: |
-| <a href="https://github.com/yeyounging"><img src="https://avatars.githubusercontent.com/u/133792082?v=4" height="120px"></a> | 공예영 <br> **yeyounging**| Frontend Service <br> 본인의 역할1 <br> 본인의 역할2|
-| <a href="https://github.com/Collection50"><img src="https://avatars.githubusercontent.com/u/86355699?v=4" height="120px"></a> | 김성민 <br> **Collection50**| Frontend Service <br> 본인의 역할1 <br> 본인의 역할2|
+| <a href="https://github.com/yeyounging"><img src="https://avatars.githubusercontent.com/u/133792082?v=4" height="120px"></a> | 공예영 <br> **yeyounging**| Frontend Service  본인의 역할1  본인의 역할2|
+| <a href="https://github.com/Collection50"><img src="https://avatars.githubusercontent.com/u/86355699?v=4" height="120px"></a> | 김성민 <br> **Collection50**| Frontend Service 본인의 역할1  본인의 역할2|
 
 <h3> DevOps part Team members </h3>
 
 | Profile | Name | Role |
 | :---: | :---: | :---: |
-| <a href="https://github.com/kylo-dev"><img src="https://avatars.githubusercontent.com/u/103489352?v=4" height="120px"></a> | 김현겸 <br> **kylo-dev**| DevOps <br> 본인의 역할1 <br> 본인의 역할2|
-| <a href="https://github.com/leejuae"><img src="https://avatars.githubusercontent.com/u/51390115?v=4" height="120px"></a> | 이주애 <br> **leejuae · Genie**| DevOps <br> 본인의 역할1 <br> 본인의 역할2|
+| <a href="https://github.com/kylo-dev"><img src="https://avatars.githubusercontent.com/u/103489352?v=4" height="120px"></a> | 김현겸 <br> **kylo-dev**| DevOps 본인의 역할1 본인의 역할2|
+| <a href="https://github.com/leejuae"><img src="https://avatars.githubusercontent.com/u/51390115?v=4" height="120px"></a> | 이주애 <br> **leejuae · Genie**| DevOps 본인의 역할1 본인의 역할2|
 
 <h3> Architecture part Team members </h3>
 
 | Profile | Name | Role |
 | :---: | :---: | :---: |
-| <a href="https://github.com/sungsil0624"><img src="https://avatars.githubusercontent.com/u/113875098?v=4" height="120px"></a> | 정준희 <br> **sungsil0624**| Architecture <br> 본인의 역할1 <br> 본인의 역할2|
-| <a href="https://github.com/anselmo228"><img src="https://avatars.githubusercontent.com/u/24919880?v=4" height="120px"></a> | 정희찬 <br> **anselmo**| Architecture <br> 본인의 역할1 <br> 본인의 역할2|
+| <a href="https://github.com/sungsil0624"><img src="https://avatars.githubusercontent.com/u/113875098?v=4" height="120px"></a> | 정준희 <br> **sungsil0624**| Architecture 본인의 역할1 본인의 역할2|
+| <a href="https://github.com/anselmo228"><img src="https://avatars.githubusercontent.com/u/24919880?v=4" height="120px"></a> | 정희찬 <br> **anselmo**| Architecture 본인의 역할1 본인의 역할2|
 
 <br>
 
