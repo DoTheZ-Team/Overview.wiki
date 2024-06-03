@@ -16,15 +16,15 @@ KEA 4기 Team DoTheZ(두더지) Glue 페이지에 온 것을 환영합니다! �
 
 ## Contribution
 
-저희의 GLUE 서비스를 직접 사용해보고 싶으시다면, [해당 페이지](https://resplendent-souffle-0732ad.netlify.app/) 이동하여 즉시 사용가능합니다. 
-저희 서비스는 카카오를 통해 로그인이 가능하며, 모든 인증 토
+저희의 GLUE 서비스를 직접 사용해보고 싶으시다면, [해당 페이지](https://resplendent-souffle-0732ad.netlify.app/) 로 이동하여 즉시 사용가능합니다. 
+저희 서비스는 카카오를 통해 로그인이 가능하며, 카카오 서비스로부터 인가 코드를 받아 처리를 합니다.
 
 <br>
 
 ## 🚨 Notice
 
-You are currently part of the very early stages of the AI-driven voice synthesis era. As there are not many regulations regarding AI models at this time, please use the service with great care to ensure it moves in the right direction. Always respect the original creators of music and pay attention to copyright issues. We are not responsible for any copyright issues that arise from the music shared by individuals.
+해당 GLUE 서비스의 아이디어 저작권 및 소스코드는 KEA 4기 DoTheZ에게 있으며 코드 무단 사용 및 무단 배포를 절대적으로 금합니다. 
 
-
+해당 프로젝트에 관해 문의 및 연락은 [해당 프로필](https://github.com/sungsil0624) 로 연락 부탁드립니다.
 
 
