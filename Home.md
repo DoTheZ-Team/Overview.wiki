@@ -1,4 +1,4 @@
-<img width="1408" alt="Screenshot 2024-06-03 at 3 58 18 PM" src="https://github.com/DoTheZ-Team/Overview/assets/24919880/7bdf01c6-7217-4e80-85b6-052aab855b24">
+<img width="758" alt="Screenshot 2024-06-03 at 6 52 37 PM" src="https://github.com/DoTheZ-Team/Overview/assets/24919880/e3b6b3ce-7a3a-4bcb-98cc-a37229dc1904">
 
 
 ## Introduction
