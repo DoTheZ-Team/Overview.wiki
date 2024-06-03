@@ -4,7 +4,7 @@
 ## Introduction
 
 KEA 4기 Team DoTheZ(두더지) Glue 페이지에 온 것을 환영합니다! 👋🏻   
-해당 위키페이지는 가천대학교 **카카오엔터프라이즈 아카데미에서 약 4달(2024.03 ~ 2024.06)동안 협업한 프로젝트에 대해 기술되어 있습니다.
+해당 위키페이지는 가천대학교 **카카오엔터프라이즈** 아카데미에서 약 4달(2024.03 ~ 2024.06)동안 협업한 프로젝트에 대해 기술되어 있습니다.
 
 <br>
 
@@ -26,10 +26,9 @@ KEA 4기 Team DoTheZ(두더지) Glue 페이지에 온 것을 환영합니다! �
 | Profile | Name | Role |
 | :---: | :---: | :---: |
 | <a href="https://github.com/yeyounging"><img src="https://avatars.githubusercontent.com/u/133792082?v=4" height="120px"></a> | 공예영 <br> **yeyounging**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
-| <a href="https://github.com/Collection50"><img src="https://avatars.githubusercontent.com/u/86355699?v=4" height="120px"></a> | 김성민 <br> ** Collection50**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
-| <a href="https://github.com/kylo-dev"><img src="https://avatars.githubusercontent.com/u/103489352?v=4" height="120px"></a> | 김현겸 <br> ** kylo**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
-| <a href="https://github.com/leejuae"><img src="https://avatars.githubusercontent.com/u/51390115?v=4" height="120px"></a> | 이주애 <br> **
-leejuae**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
+| <a href="https://github.com/Collection50"><img src="https://avatars.githubusercontent.com/u/86355699?v=4" height="120px"></a> | 김성민 <br> **Collection50**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
+| <a href="https://github.com/kylo-dev"><img src="https://avatars.githubusercontent.com/u/103489352?v=4" height="120px"></a> | 김현겸 <br> **kylo**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
+| <a href="https://github.com/leejuae"><img src="https://avatars.githubusercontent.com/u/51390115?v=4" height="120px"></a> | 이주애 <br> **leejuae**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
 | <a href="https://github.com/sungsil0624"><img src="https://avatars.githubusercontent.com/u/113875098?v=4" height="120px"></a> | 정준희 <br> **sungsil0624**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
 | <a href="https://github.com/anselmo228"><img src="https://avatars.githubusercontent.com/u/24919880?v=4" height="120px"></a> | Heechan Chung <br> **anselmo**| Create a Docker Image for Inferring UVR Models <br> Manage AWS S3 buckets, Lambda, and API gateways <br> Managing singtome project model experiments|
 
